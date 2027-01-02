@@ -1,6 +1,7 @@
 /* CoolerPop friend-invite page. No cookies, tracking, or analytics. */
 (function () {
-  var CODE_RE = /^CP-[A-Za-z0-9]{5}$/i;
+  // Real CoolerPop friend codes never use 0, O, 1, I, or L.
+  var CODE_RE = /^CP-[A-HJ-KM-NP-Z2-9]{5}$/i;
 
   function inviteCodeFromPath(pathname) {
     var path = pathname || "";
