@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["5GGYZ9F77N.com.roueigames.coolerpop"],
+        "components": [{ "/": "/add/*" }],
+        "appID": "5GGYZ9F77N.com.roueigames.coolerpop",
+        "paths": ["/add/*"]
+      }
+    ]
+  }
+}
