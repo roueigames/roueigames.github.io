@@ -78,3 +78,31 @@ a, main p, main li {
   overflow-wrap: anywhere;
   word-wrap: break-word;
 }
+
+/* Friend invite landing */
+.invite .friend-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 1.45rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  margin: 0.2em 0 0.8em;
+}
+.invite .btn,
+.btn {
+  display: inline-block;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+  padding: 0.55rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--soft);
+  color: var(--text);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.invite .btn:hover,
+.btn:hover { text-decoration: none; border-color: var(--muted); }
+.invite .store-links { margin-top: 1.4rem; }
+.invite .copy-status { color: var(--muted); margin-top: 0.35rem; }
+.invite .copy-status:empty { display: none; }
+.site-footer a { color: var(--link); }
